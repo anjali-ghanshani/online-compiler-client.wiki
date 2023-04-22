@@ -2,6 +2,14 @@
 
 This application is a dummy coding quiz application created in Vue3. Documentation related to approach, tasks, design decisions, etc is listed below.
 
+---
+
+- [Design Decisions](https://github.com/anjali-ghanshani/online-compiler-client/wiki/Design-Decisions)
+- [Project Requirements](https://github.com/anjali-ghanshani/online-compiler-client/wiki/Project-Requirements)
+- [Project Tasks](https://github.com/anjali-ghanshani/online-compiler-client/wiki/Project-Tasks)
+
+---
+
 Terminologies:
 - `quiz`: A test that's testing the user's programming knowledge
 - `questionBank`: All the questions data
